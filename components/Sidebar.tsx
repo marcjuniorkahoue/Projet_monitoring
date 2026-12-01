@@ -72,7 +72,7 @@ export default function Sidebar({ peutGerer, nom, fonction, role }: Props) {
         </Link>
 
         <form action={deconnexion}>
-          <button className="exit" type="submit">Quitter</button>
+          <button className="exit" type="submit">Déconnexion</button>
         </form>
       </nav>
     </>
